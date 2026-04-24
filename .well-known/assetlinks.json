@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.eduvia.app",
+    "sha256_cert_fingerprints": [
+      "F6:4E:18:A4:98:39:28:26:76:AA:AF:1F:E2:2A:C0:24:49:4C:C5:3A:54:3C:A0:4F:93:82:0D:6E:F9:AC:B1:F3"
+    ]
+  }
+}]
